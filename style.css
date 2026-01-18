@@ -1,0 +1,221 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Rubik", sans-serif;
+}
+.container{
+    margin: 0 auto;
+    width: 1300px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+.nav_item{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.nav_item a{
+    color: #363853;
+    transition: 0.5s;
+}
+.nav_item a:hover{
+    color: #FF6838;
+}
+.btn{
+     padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    background: #ff7a45;
+    color: white;
+    box-shadow: 0 10px 20px rgba(255,122,69,0.4);
+    
+}
+.nav_main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+}
+.left h3{
+    font-size: 50px;
+    color: #363853;
+    line-height: 1.2;
+
+}
+.left h3 span{
+    color: #FF7A50;
+}
+.left p{
+    margin: 25px 0;
+    color: #363853;
+    line-height: 1.6;
+}
+.left{
+    margin-bottom: 150px;
+}
+.foog{
+    margin-top: 50px;
+    
+}
+.service {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+}
+.service-img img {
+    width: 600px;
+    margin-right: 100px;
+}
+.service-text h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    color: #363853;
+    margin-bottom: 80px;
+}
+.service-text span {
+    color: #FF7A50;
+}
+.service-text p {
+    margin: 20px 0;
+    color: #363853;
+    line-height: 1.6;
+    margin-bottom: 90px;
+}
+.btn_orange{
+    font-size: 16px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 12px 12px 0 12px;
+    background: #ff7a45;
+    color: white;
+    box-shadow: 0 10px 20px rgba(255,122,69,0.4);
+}
+.food {
+    padding: 80px 0;
+    text-align: center;
+}
+.food h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #363853;
+}
+.food span {
+    color: #ff7a45;
+}
+.food-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.card {
+    width: 300px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    text-align: left;
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.card h3 {
+    margin: 15px 0 5px;
+    font-size: 18px;
+    color: #363853;
+}
+.card p {
+    font-size: 14px;
+    color: #777;
+}
+.card button {
+    margin-top: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #ff7a45;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+}
+.app {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+.app-text {
+    width: 45%;
+}
+.app-text h2 {
+    font-size: 36px;
+    color: #363853;
+}
+.app-text span {
+    color: #ff7a45;
+}
+.app-text p {
+    margin: 20px 0;
+    color: #363853;
+    line-height: 1.6;
+}
+.stores img {
+    height: 45px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.phones {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.middle {
+    transform: scale(1.1);
+}
+.subscribe {
+    background: linear-gradient(135deg, #ff7a45, #ff9966);
+    margin: 80px;
+    padding: 60px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+}
+.subscribe h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.subscribe-box {
+    background: white;
+    width: 500px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.subscribe-box input {
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+    width: 70%;
+}
+.subscribe-box button {
+    border: none;
+    background: #ff7a45;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 40px;
+    cursor: pointer;
+}
